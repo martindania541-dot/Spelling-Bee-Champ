@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Practice spelling with a fun 100-word spelling bee challenge.">
+  <title>HoneyBee Spelling | 100-Word Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="HoneyBee Spelling home">
+      <span class="brand-mark" aria-hidden="true">🐝</span>
+      <span>HoneyBee <strong>Spelling</strong></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#game">Play</a>
+      <a href="#how-it-works">How it works</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="game">
+      <div class="hero-copy">
+        <p class="eyebrow">DAILY SPELLING CHALLENGE</p>
+        <h1>Make every word <span>count.</span></h1>
+        <p class="hero-text">Hear the word, use the hint, and type the correct spelling. Build your score across 100 playful challenges.</p>
+        <div class="feature-row">
+          <div class="feature">
+            <strong>100</strong>
+            <span>Unique words</span>
+          </div>
+          <div class="feature">
+            <strong>10</strong>
+            <span>Points per word</span>
+          </div>
+          <div class="feature">
+            <strong>∞</strong>
+            <span>Ways to improve</span>
+          </div>
+        </div>
+      </div>
+
+      <section class="game-card" aria-label="Spelling bee game">
+        <div class="game-topline">
+          <p class="round-label">Round <strong id="round">1</strong> <span>/ 100</span></p>
+          <p class="score">Score <strong id="score">0</strong><span>/1000</span></p>
+        </div>
+        <div class="progress-track" aria-label="Game progress">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+
+        <div class="word-stage">
+          <span class="bee-badge" aria-hidden="true">🐝</span>
+          <button id="hearBtn" class="hear-button" type="button" aria-label="Hear the word">
+            <span aria-hidden="true">🔊</span>
+            Hear word
+          </button>
+        </div>
+
+        <p id="hint" class="hint" aria-live="polite"></p>
+
+        <label class="sr-only" for="answer">Your spelling</label>
+        <input id="answer" type="text" placeholder="Type the spelling..." autocomplete="off" spellcheck="false">
+        <div class="buttons">
+          <button id="checkBtn" type="button">Check answer</button>
+          <button id="nextBtn" type="button">Next word →</button>
+        </div>
+
+        <p id="feedback" aria-live="polite"></p>
+        <button id="restartBtn" class="restart-button hidden" type="button">Play again</button>
+      </section>
+    </section>
+
+    <section class="how-it-works" id="how-it-works">
+      <p class="eyebrow">SIMPLE AND FUN</p>
+      <h2>Three steps to a better spelling streak</h2>
+      <div class="steps">
+        <article>
+          <span>1</span>
+          <h3>Listen</h3>
+          <p>Press the sound button to hear each word clearly.</p>
+        </article>
+        <article>
+          <span>2</span>
+          <h3>Decode</h3>
+          <p>Use the hint when you need a little extra direction.</p>
+        </article>
+        <article>
+          <span>3</span>
+          <h3>Spell</h3>
+          <p>Type your answer and earn points for every success.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#">
+      <span class="brand-mark" aria-hidden="true">🐝</span>
+      <span>HoneyBee <strong>Spelling</strong></span>
+    </a>
+    <p>Learn, listen, and grow one word at a time.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
